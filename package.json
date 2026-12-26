@@ -1,0 +1,28 @@
+{
+  "name": "cad-bom-cleaner",
+  "version": "1.0.0",
+  "description": "TypeScript utility for cleaning, deduplicating, and normalizing Bill of Materials (BOM) CSV exports from AutoCAD, Autodesk Fusion, and ArchiCAD.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "check-types": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts"
+  },
+  "keywords": [
+    "cad",
+    "bom",
+    "autocad",
+    "fusion360",
+    "archicad",
+    "typescript",
+    "csv"
+  ],
+  "author": "Oleksii <prostohapka@gmail.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
